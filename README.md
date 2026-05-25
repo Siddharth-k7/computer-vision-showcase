@@ -1,6 +1,6 @@
-# Computer Vision Practice
+# Image Classification
 
-This repo is my small computer vision shelf: CNNs, transfer learning, image basics, and a few experiments where the model looked at pixels and I looked at the loss curve with trust issues.
+One-line version: a computer vision showcase with CNNs, MNIST, RGB image basics, AlexNet, VGG, ResNet, Inception, CIFAR-10, flowers, and Rock Paper Scissors classification.
 
 <p align="center">
   <img src="https://img.shields.io/badge/computer--vision-0B5FFF?style=for-the-badge" alt="computer vision">
@@ -18,6 +18,12 @@ This repo is my small computer vision shelf: CNNs, transfer learning, image basi
 <p align="center">
   <img src="assets/cv-practice-reel.gif" alt="Computer vision practice animation" width="760">
 </p>
+
+## What It Does
+
+This repo brings together my image classification practice work: training CNNs from scratch, using pretrained models, and trying transfer learning on different image datasets.
+
+Useful because it shows the full learning path: image basics first, then classic CNNs, then pretrained architectures. Basically, from "what is RGB?" to "why is this model so confident and so wrong?"
 
 ## What I Worked On
 
@@ -74,3 +80,10 @@ jupyter notebook
 ```
 
 Some notebooks may need extra setup depending on the model. Classic deep learning behavior: first it asks for packages, then it asks for patience.
+
+## Links
+
+- Repo: https://github.com/Siddharth-k7/Image-classification
+- TensorFlow docs: https://www.tensorflow.org/tutorials
+- PyTorch docs: https://pytorch.org/tutorials/
+- Live demo: not hosted; the notebook outputs and GIF above are the demo.
