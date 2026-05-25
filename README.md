@@ -3,6 +3,19 @@
 This repo is my small computer vision shelf: CNNs, transfer learning, image basics, and a few experiments where the model looked at pixels and I looked at the loss curve with trust issues.
 
 <p align="center">
+  <img src="https://img.shields.io/badge/computer--vision-0B5FFF?style=for-the-badge" alt="computer vision">
+  <img src="https://img.shields.io/badge/deep--learning-7C3AED?style=for-the-badge" alt="deep learning">
+  <img src="https://img.shields.io/badge/tensorflow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras">
+  <img src="https://img.shields.io/badge/cnn-111827?style=for-the-badge" alt="CNN">
+  <img src="https://img.shields.io/badge/pytorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/mnist-2563EB?style=for-the-badge" alt="MNIST">
+  <img src="https://img.shields.io/badge/image--classification-059669?style=for-the-badge" alt="image classification">
+  <img src="https://img.shields.io/badge/transfer--learning-F59E0B?style=for-the-badge" alt="transfer learning">
+  <img src="https://img.shields.io/badge/cifar10-DC2626?style=for-the-badge" alt="CIFAR-10">
+</p>
+
+<p align="center">
   <img src="assets/cv-practice-reel.gif" alt="Computer vision practice animation" width="760">
 </p>
 
